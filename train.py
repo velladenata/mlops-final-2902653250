@@ -7,8 +7,8 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score
 
 BEST_CONFIG = {
-    'n_estimators': 300,
-    'max_depth': None,
+    'n_estimators': 50,
+    'max_depth': 2,
     'random_state': 42
 }
 
@@ -59,7 +59,7 @@ if __name__ == '__main__':
     predictions = model.predict(X_test)
 
     accuracy = accuracy_score(y_test, predictions)
-    f1 = f1_score(y_test, predictions, average='weighted')
+    f1 = f1_score(y_test, predictions, average='binary')
 
     print(f'Accuracy: {accuracy:.4f}')
     print(f'F1 Score: {f1:.4f}')
