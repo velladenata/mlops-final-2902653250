@@ -41,7 +41,7 @@ def test_f1_score():
     model = train_model(X_train, y_train)
     predictions = model.predict(X_test)
 
-    f1 = f1_score(y_test, predictions, average='weighted')
+    f1 = f1_score(y_test, predictions, average='binary')
 
     assert f1 >= MIN_F1, (
         f'F1 Score {f1:.4f} is below {MIN_F1}'
