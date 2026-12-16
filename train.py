@@ -7,8 +7,8 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score
 
 BEST_CONFIG = {
-    'n_estimators': 50,
-    'max_depth': 2,
+    'n_estimators': 300,
+    'max_depth': None,
     'random_state': 42
 }
 
