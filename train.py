@@ -8,7 +8,7 @@ from sklearn.metrics import accuracy_score, f1_score
 
 BEST_CONFIG = {
     'n_estimators': 100,
-    'max_depth': 3,
+    'max_depth': 2,
     'random_state': 42
 }
 
